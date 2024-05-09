@@ -1,1 +1,0 @@
-https://livewire.laravel.com/screencast/getting_started/installation
